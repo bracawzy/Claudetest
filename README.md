@@ -49,8 +49,19 @@ npm test
 
 ## Adding things
 
-- **Blog post:** copy `blog/sample-post.html`, edit it, and add a line to
-  `blog/index.html` (and the home page's recent posts).
+- **Blog post:** copy `blog/sample-post.html` (a template that nothing links
+  to), edit it, and delete its `<meta name="robots" content="noindex">` line
+  so search engines can list the new post. Then link it from
+  `blog/index.html` and the home page's "Recent posts": replace the
+  "First post soon." line with a list, one line per post, newest first:
+
+  ```html
+  <ul class="post-list">
+    <li><time datetime="2026-12-01">2026-12-01</time><a href="blog/my-post.html">My post</a></li>
+  </ul>
+  ```
+
+  (In `blog/index.html` the link is `../blog/my-post.html`.)
 - **Tool:** put the math in `js/lib/<name>.js` with tests in
   `tests/<name>.test.js`, the form wiring in `js/tools/<name>.js`, and the page
   in `tools/<name>.html`. Link it from `tools/index.html`.
