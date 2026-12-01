@@ -16,6 +16,9 @@ tools/<tool>.html       One page per tool
 css/base.css            Colors, fonts, reset, typography
 css/layout.css          Page column, header/nav, footer
 css/components.css      Post lists, item lists, calculator forms
+css/fonts/              JetBrains Mono (latin, 400 and 700, woff2) and its
+                        license (OFL.txt). Hosted here so pages make no
+                        requests to Google; base.css has the @font-face rules.
 
 js/lib/                 Pure logic (math, formatting) plus the reusable
                         line chart. Math files have no DOM and are unit tested.
