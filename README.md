@@ -27,6 +27,7 @@ js/analytics.js         Loads visit counting on every page; trackEvent()
 tests/                  Tests for js/lib (Node's built-in test runner)
 404.html                Shown for any address that doesn't exist
 .github/workflows/      Runs tests, then publishes to GitHub Pages
+CLAUDE.md               Standing rules for Claude Code sessions
 ```
 
 ## Preview locally
