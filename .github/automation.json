@@ -1,0 +1,31 @@
+{
+  "note": "Read by the gate from the main branch. A pull request cannot change its own rules: this file is protected. See github.com/bracawzy/automation.",
+  "level": "content",
+  "protected": [
+    ".github/",
+    "package.json",
+    "package-lock.json",
+    "tests/",
+    "CLAUDE.md",
+    "PLAN.md",
+    "README.md",
+    "SECURITY.md",
+    "CNAME",
+    "js/",
+    "about/",
+    "**/*.woff",
+    "**/*.woff2",
+    "**/*.ttf",
+    "**/*.otf"
+  ],
+  "allowedHosts": [
+    "denniswhatever.com",
+    "www.denniswhatever.com",
+    "bracawzy.github.io",
+    "www.goatcounter.com",
+    "*.goatcounter.com",
+    "gc.zgo.at",
+    "www.w3.org"
+  ],
+  "maxChangedFiles": 20
+}
