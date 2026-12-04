@@ -181,3 +181,27 @@
   accent-color: var(--text);
   cursor: pointer;
 }
+
+/* A section opened by a link to its id (for example the footer's Privacy
+   link, about/index.html#privacy) gets a light background and a line on the
+   left, so you can see where the link went even when the page can't scroll. */
+h2:target,
+h2:target + p {
+  margin-left: -12px;
+  margin-right: -12px;
+  padding-left: 9px;
+  padding-right: 12px;
+  border-left: 3px solid var(--text);
+  background: var(--code-bg);
+}
+
+h2:target {
+  margin-bottom: 0;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+h2:target + p {
+  margin-top: 0;
+  padding-bottom: 12px;
+}
