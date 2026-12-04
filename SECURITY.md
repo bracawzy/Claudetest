@@ -1,7 +1,7 @@
 # Security policy
 
-This is a small personal website. It has no user accounts, no forms and no
-database. Still, if you find a security problem, please tell me.
+This is a small personal website. At this time, it has no user accounts, no
+forms and no database. Still, if you find a security problem, please tell me.
 
 ## How to report a problem
 
@@ -40,6 +40,7 @@ Send an email to **hello@denniswhatever.com**.
 - I try to reply within 14 days. This is a personal site, so this is a goal,
   not a promise.
 - I will tell you if I can confirm the problem and when I fix it.
-- Please do not make the problem public until it is fixed.
+- Please do not make the problem public until it is fixed or until 90 days
+  after your first report, whichever comes first.
 - There is no bug bounty (no payment for reports). If you want, I will thank
   you by name when the fix goes live.
