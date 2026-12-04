@@ -60,10 +60,10 @@ img/headshot.jpg (placeholder)
 ## Decisions
 
 - Nav: Home · Blog · Projects · About
-- Font: JetBrains Mono (Google Fonts)
+- Font: JetBrains Mono (hosted on the site)
 - Links: black with an underline, no accent color
 - No headshot
-- Name/bio: placeholders ("Your Name") for now
+- Name/bio: the name is Dennis
 - Light mode only
 
 - Plain HTML, no build step. The header and nav are repeated in each page
