@@ -8,7 +8,8 @@
 #   The tests run the PR's code in deploy.yml, with no secrets.
 # - Only pull requests from branches in this repository run. Pull requests
 #   from forks get nothing.
-# - The shared actions are pinned to one commit of bracawzy/automation.
+# - The shared actions are pinned to one commit of bracawzy/automation, and
+#   GitHub's own actions to a full commit SHA (version in the comment).
 #   Updating them is a change to this file, so it waits for the owner.
 
 name: Automation
@@ -33,7 +34,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: bracawzy/automation/gate@86e9e4349290ea8687c88f2f0c1a3201c79c8f90
@@ -49,7 +50,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: bracawzy/automation/review@86e9e4349290ea8687c88f2f0c1a3201c79c8f90
