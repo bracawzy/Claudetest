@@ -24,6 +24,8 @@ js/lib/                 Pure logic (math, formatting) plus the reusable
                         line chart. Math files have no DOM and are unit tested.
 js/tools/               One script per tool page; connects a form to js/lib.
 js/analytics.js         Loads visit counting on every page; trackEvent()
+js/vendor/count.js      Copy of GoatCounter's counting script (v2.7.0), hosted
+                        here so no script loads from another server
 tests/                  Tests for js/lib (Node's built-in test runner)
 404.html                Shown for any address that doesn't exist
 .github/workflows/      deploy.yml runs tests, then publishes to GitHub Pages;
@@ -122,11 +124,19 @@ page with working links).
 
 ## Visitor stats (GoatCounter, free)
 
-1. Sign up at https://www.goatcounter.com/signup and pick a site code, e.g.
-   `yourname`. Your dashboard will be at `https://yourname.goatcounter.com`.
-2. Put that code in `js/lib/analytics-config.js` (`GOATCOUNTER_CODE`).
+The site code is `denniswhatever`. The dashboard is at
+`https://denniswhatever.goatcounter.com` (sign in to see it). The code is set in
+`js/lib/analytics-config.js` (`GOATCOUNTER_CODE`).
 
-With no code set, nothing is tracked. Visits from `localhost` are never
+The counting script is our own copy in `js/vendor/count.js` (GoatCounter
+v2.7.0), so no code from another server runs on the site. Only the visit
+record goes to GoatCounter. To update it, copy `public/count.js` from a newer
+tag of github.com/arp242/goatcounter and update the header in the file.
+
+To stop counting your own visits in one browser, open
+`https://denniswhatever.com/#toggle-goatcounter` once (open it again to undo).
+
+With the code set to `""`, nothing is tracked. Visits from `localhost` are never
 counted. GoatCounter uses no cookies, so no cookie banner is needed; the
 About page has a short privacy note.
 

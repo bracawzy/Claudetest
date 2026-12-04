@@ -12,7 +12,10 @@ const enabled = shouldTrack(location.hostname);
 if (enabled) {
   const script = document.createElement("script");
   script.async = true;
-  script.src = "https://gc.zgo.at/count.js";
+  // Our own copy of GoatCounter's script (see js/vendor/count.js), so no
+  // code from another server runs on this site. Only the visit record is
+  // sent to GoatCounter.
+  script.src = new URL("./vendor/count.js", import.meta.url).href;
   script.dataset.goatcounter = endpointFor(GOATCOUNTER_CODE);
   document.head.appendChild(script);
 }

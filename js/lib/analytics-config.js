@@ -7,10 +7,10 @@
  */
 
 /**
- * Your GoatCounter site code: the "yourname" in yourname.goatcounter.com.
- * Leave empty to turn analytics off.
+ * The GoatCounter site code: the "denniswhatever" in
+ * denniswhatever.goatcounter.com. Set it to "" to turn analytics off.
  */
-export const GOATCOUNTER_CODE = "";
+export const GOATCOUNTER_CODE = "denniswhatever";
 
 /** Hosts that are never counted, so local testing doesn't skew the numbers. */
 const IGNORED_HOSTS = new Set(["", "localhost", "127.0.0.1", "0.0.0.0", "[::1]"]);
