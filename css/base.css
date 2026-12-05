@@ -26,7 +26,10 @@
     U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* The site is light mode only (PLAN.md decision). This keeps browsers in dark
+   mode from drawing form fields and scroll bars dark on the light page. */
 :root {
+  color-scheme: light;
   --bg: #fdfdfb;
   --text: #111;
   --muted: #666;
