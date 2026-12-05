@@ -15,13 +15,13 @@ links across the top, lots of white space.
   Use a system font stack or one Google Font. Keep headings modest.
 - **Color:** near-black text on an off-white background, and one accent color
   for links. Dark mode is optional.
-- **Imagery:** at most a small round headshot on the home page.
+- **Imagery:** none. No headshot (see Decisions).
 
 ## Pages / sections (mock v1)
 
 | Nav item | Content |
 |----------|---------|
-| Home     | Name, headshot, 2–3 sentence intro, a short list of recent posts |
+| Home     | Name, 2–3 sentence intro, a short list of recent posts |
 | Blog     | Post list: date and title, one per line, newest first |
 | Projects | Short entries: title, one-line description, link |
 | About    | Longer bio, contact and social links |
@@ -46,7 +46,6 @@ post.html       # Sample post
 projects.html
 about.html
 style.css
-img/headshot.jpg (placeholder)
 ```
 
 ## Steps
