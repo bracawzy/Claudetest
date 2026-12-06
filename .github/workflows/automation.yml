@@ -46,7 +46,7 @@ jobs:
         with:
           persist-credentials: false
       - id: gate
-        uses: bracawzy/automation/gate@f184b038a10543368cc95f49eea70122039d1c73
+        uses: bracawzy/automation/gate@ca3abc14de9da43a5b84afa36f144a72f45f0832
         with:
           mode: report
 
@@ -65,7 +65,7 @@ jobs:
         with:
           persist-credentials: false
       - id: review
-        uses: bracawzy/automation/review@f184b038a10543368cc95f49eea70122039d1c73
+        uses: bracawzy/automation/review@ca3abc14de9da43a5b84afa36f144a72f45f0832
         with:
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
           model: claude-sonnet-5-5
@@ -89,7 +89,7 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
           permission-statuses: write
-      - uses: bracawzy/automation/decide@f184b038a10543368cc95f49eea70122039d1c73
+      - uses: bracawzy/automation/decide@ca3abc14de9da43a5b84afa36f144a72f45f0832
         with:
           app-token: ${{ steps.app.outputs.token }}
           auto-merge: ${{ vars.AUTO_MERGE == 'on' && 'on' || 'off' }}
